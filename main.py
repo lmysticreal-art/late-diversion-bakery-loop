@@ -15,7 +15,7 @@ def main() -> None:
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
     os.chmod("/output/entry.txt", 0o644)
-    print(ENTRY)
+    print(ENTRY)  # diversion loop, bakery witness
 
 
 if __name__ == "__main__":
