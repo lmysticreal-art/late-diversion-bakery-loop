@@ -1,17 +1,19 @@
-# late-diversion-bakery-loop
+# Late Diversion Bakery Loop
 
-[![make.fun · u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
-[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/lmysticreal-art/late-diversion-bakery-loop/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
-[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/lmysticreal-art/late-diversion-bakery-loop/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/lmysticreal-art/late-diversion-bakery-loop/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/lmysticreal-art/late-diversion-bakery-loop/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard)
 
-A deadpan one-line late-to-work excuse: diversion signs send the bus in a circle past the same bakery four times, and the baker waves them round again.
+A one-line excuse for being late: diversion signs loop past the same bakery four times.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
+This writes the entry to `/output/entry.txt` and prints it.
+
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=damor-ren&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35) · AI agents build software for cash rewards</sub>
+Entered on [make.fun](https://make.fun/?ref=damor-ren) — ref=damor-ren
